@@ -38,7 +38,7 @@ export function SiteHeader() {
             href={SITE.appUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className={`${PILL} bg-primary text-white hover:bg-primary/90`}
+            className={`${PILL} bg-primary text-[#0a0a0a] hover:bg-primary/90`}
           >
             Empezá ahora <span aria-hidden>→</span>
           </a>
@@ -82,7 +82,7 @@ export function SiteHeader() {
               href={SITE.appUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className={`${PILL} justify-center bg-primary text-white hover:bg-primary/90`}
+              className={`${PILL} justify-center bg-primary text-[#0a0a0a] hover:bg-primary/90`}
             >
               Empezá ahora <span aria-hidden>→</span>
             </a>

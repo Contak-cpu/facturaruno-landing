@@ -45,7 +45,7 @@ export default function Page() {
         </UL>
 
         <Callout>
-          En FácilUno elegís tu condición una vez, en la configuración. A partir de ahí el sistema te muestra solo
+          En Facturar Uno elegís tu condición una vez, en la configuración. A partir de ahí el sistema te muestra solo
           los comprobantes que te corresponden y calcula el neto gravado y el IVA por renglón de forma automática.
         </Callout>
 

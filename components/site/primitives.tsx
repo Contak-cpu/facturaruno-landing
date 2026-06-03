@@ -22,7 +22,7 @@ export function CTAButton({
 }) {
   const styles =
     variant === 'primary'
-      ? 'bg-primary text-white hover:bg-primary/90'
+      ? 'bg-primary text-[#0a0a0a] hover:bg-primary/90'
       : 'border border-white/20 text-white hover:bg-white hover:text-[#0a0a0a]'
   return (
     <a

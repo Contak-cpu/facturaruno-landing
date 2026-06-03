@@ -124,7 +124,7 @@ export function Home() {
           </div>
 
           <div className="relative">
-            <span className="absolute -top-3 left-6 z-10 rounded-md bg-primary px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-white shadow-lg shadow-primary/40">
+            <span className="absolute -top-3 left-6 z-10 rounded-md bg-primary px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-[#0a0a0a] shadow-lg shadow-primary/40">
               Así facturás tus ventas
             </span>
             <InvoiceMockup />
@@ -270,7 +270,7 @@ export function Home() {
       <section className="border-t border-white/10 px-5 py-24 sm:px-8">
         <SectionHeading
           n="02"
-          eyebrow="Por qué FácilUno"
+          eyebrow="Por qué Facturar Uno"
           title={<>Lo que el portal de AFIP <span className="text-primary">te complica.</span></>}
         />
         <div className="mx-auto mt-12 grid max-w-4xl gap-4 md:grid-cols-2">
@@ -288,7 +288,7 @@ export function Home() {
           </div>
           <div className="rounded-2xl border-2 border-primary bg-primary/[0.05] p-7">
             <h3 className="mb-5 flex items-center gap-2 text-lg font-bold text-primary">
-              <Check className="size-5" /> Con FácilUno
+              <Check className="size-5" /> Con Facturar Uno
             </h3>
             <ul className="space-y-3.5">
               {compareGood.map((item) => (
@@ -318,7 +318,7 @@ export function Home() {
               }`}
             >
               {p.highlighted && (
-                <span className="absolute -top-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-primary px-3 py-1 text-[10px] font-extrabold uppercase tracking-[0.14em] text-white">
+                <span className="absolute -top-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-primary px-3 py-1 text-[10px] font-extrabold uppercase tracking-[0.14em] text-[#0a0a0a]">
                   Más elegido
                 </span>
               )}
@@ -333,7 +333,7 @@ export function Home() {
               <Link
                 href="/precios"
                 className={`mt-5 ${PILL} justify-center ${
-                  p.highlighted ? 'bg-primary text-white hover:bg-primary/90' : 'border border-white/20 text-white hover:bg-white hover:text-[#0a0a0a]'
+                  p.highlighted ? 'bg-primary text-[#0a0a0a] hover:bg-primary/90' : 'border border-white/20 text-white hover:bg-white hover:text-[#0a0a0a]'
                 }`}
               >
                 Ver plan

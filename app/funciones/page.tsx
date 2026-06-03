@@ -20,7 +20,7 @@ import { SITE } from '@/components/site/site-config'
 export const metadata: Metadata = {
   title: 'Funciones',
   description:
-    'Todo lo que hace FácilUno: facturación masiva desde ventas, comprobantes A/B/C, notas de crédito y débito, automatización, multi-empresa, historial, estadísticas y más.',
+    'Todo lo que hace Facturar Uno: facturación masiva desde ventas, comprobantes A/B/C, notas de crédito y débito, automatización, multi-empresa, historial, estadísticas y más.',
 }
 
 const comprobantes = [
@@ -83,7 +83,7 @@ export default function FuncionesPage() {
       <PageHero
         eyebrow="Funciones"
         title={<>Todo para facturar <span className="text-primary">tus ventas</span></>}
-        subtitle="FácilUno conecta tus tiendas con AFIP/ARCA y emite comprobantes electrónicos reales: en lote, automáticos o manuales. Esto es lo que incluye."
+        subtitle="Facturar Uno conecta tus tiendas con AFIP/ARCA y emite comprobantes electrónicos reales: en lote, automáticos o manuales. Esto es lo que incluye."
       >
         <CTAButton href={SITE.appUrl}>
           Empezá en facil.uno <ArrowRight className="size-4" />
@@ -214,7 +214,7 @@ export default function FuncionesPage() {
                 'Confirmás la aceptación de la delegación',
               ].map((step, i) => (
                 <li key={step} className="flex items-start gap-3 text-sm text-white/70">
-                  <span className="grid size-5 shrink-0 place-items-center rounded-full bg-primary text-[11px] font-bold text-white">
+                  <span className="grid size-5 shrink-0 place-items-center rounded-full bg-primary text-[11px] font-bold text-[#0a0a0a]">
                     {i + 1}
                   </span>
                   {step}

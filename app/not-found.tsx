@@ -13,7 +13,7 @@ export default function NotFound() {
         <p className="mt-4 text-white/55">
           El comprobante que buscás no existe (todavía). Volvé al inicio para seguir.
         </p>
-        <Link href="/" className={`mt-8 ${PILL} bg-primary text-white hover:bg-primary/90`}>
+        <Link href="/" className={`mt-8 ${PILL} bg-primary text-[#0a0a0a] hover:bg-primary/90`}>
           Volver al inicio
         </Link>
       </section>

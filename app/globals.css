@@ -8,15 +8,15 @@
   --foreground: #0f172a;
   --card: #ffffff;
   --card-foreground: #0f172a;
-  /* ▼▼ COLOR DE MARCA ▼▼ (cambialo acá y se recolorea todo) */
-  --primary: #2563eb;
-  --primary-foreground: #ffffff;
+  /* ▼▼ COLOR DE MARCA — Facturar Uno = amarillo/dorado ▼▼ (cambialo acá y se recolorea todo) */
+  --primary: #eab308;
+  --primary-foreground: #0a0a0a;
   /* ▲▲ */
   --muted: #f3f3f7;
   --muted-foreground: #475569;
   --border: #e2e2ec;
   --input: #e2e2ec;
-  --ring: #2563eb; /* = --primary */
+  --ring: #eab308; /* = --primary */
   --radius: 0.75rem;
 }
 
@@ -25,15 +25,15 @@
   --foreground: #f4f4f5;
   --card: #0a0a0a;
   --card-foreground: #f4f4f5;
-  /* ▼▼ COLOR DE MARCA (dark) ▼▼ */
-  --primary: #3b82f6;
-  --primary-foreground: #ffffff;
+  /* ▼▼ COLOR DE MARCA (dark) — Facturar Uno = amarillo ▼▼ */
+  --primary: #facc15;
+  --primary-foreground: #0a0a0a;
   /* ▲▲ */
   --muted: #161618;
   --muted-foreground: #a1a1aa;
   --border: #1f1f23;
   --input: #1f1f23;
-  --ring: #3b82f6; /* = --primary */
+  --ring: #facc15; /* = --primary */
 }
 
 @theme inline {
@@ -78,14 +78,14 @@
   }
 }
 
-/* Línea de barrido sutil para la fila activa del mockup */
+/* Pulso sutil para la tarjeta de resultado (emisión OK) del mockup */
 @keyframes fb-pulse-ring {
   0%,
   100% {
-    box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.18);
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.18);
   }
   50% {
-    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.08);
+    box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.08);
   }
 }
 .fb-pulse {

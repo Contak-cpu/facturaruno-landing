@@ -1,6 +1,8 @@
-# FácilUno · Facturación — Landing
+# Facturar Uno — Landing
 
-Landing **100% informativa** de la facturación electrónica AFIP/ARCA de FácilUno. No tiene base de datos ni emite comprobantes: presenta la información y redirige al ecosistema en **[facil.uno](https://facil.uno)**.
+Landing **100% informativa** de la facturación electrónica AFIP/ARCA de **Facturar Uno** (módulo de facturación del ecosistema facil.uno). No tiene base de datos ni emite comprobantes: presenta la información y redirige a **[facil.uno](https://facil.uno)**.
+
+Marca: hexágono oficial en variante **amarilla/dorada** (cada producto del ecosistema usa su color: FácilUno azul, FacilBundles rosa, Fulfillment naranja, Facturar amarillo).
 
 Construida con el formato de landing de **FacilBundles v2** y el resumen interno de facturación (docs internos, no incluidos en este repo).
 

@@ -38,7 +38,7 @@ export default function Page() {
         </P>
 
         <Callout>
-          En FácilUno este ida y vuelta es automático: emitís desde tus ventas y obtenés el CAE real, el número
+          En Facturar Uno este ida y vuelta es automático: emitís desde tus ventas y obtenés el CAE real, el número
           de comprobante y el PDF con QR sin entrar al portal de AFIP. Si una factura falla, ves el error puntual
           de AFIP para corregirla.
         </Callout>

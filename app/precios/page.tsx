@@ -1,14 +1,20 @@
 import type { Metadata } from 'next'
-import { ArrowRight, Check, Wallet, Building, Sparkles } from 'lucide-react'
+import { ArrowRight, Check, Minus, Wallet, Building, Sparkles, PackageCheck } from 'lucide-react'
 import { PageShell, PageHero } from '@/components/site/page-shell'
 import { CTAButton, SectionHeading, Card } from '@/components/site/primitives'
 import { SITE } from '@/components/site/site-config'
-import { PLANS, PRICING_FAQS, PAYMENT_NOTE, PLUS_NOTE } from '@/lib/content'
+import { PLANS, PRICING_FAQS, PAYMENT_NOTE, PLUS_NOTE, INCLUDED_ALL, COMPARISON, PROFILES } from '@/lib/content'
 
 export const metadata: Metadata = {
   title: 'Precios',
   description:
-    'Planes de FácilUno por volumen de comprobantes: Básico, Profesional, Empresarial y Premium. Pago en USDT o transferencia. Precios de referencia; el valor vigente se confirma en facil.uno.',
+    'Planes de Facturar Uno por volumen de comprobantes: Básico, Profesional, Empresarial y Premium. Comparativa detallada, qué incluye cada plan, medios de pago y FAQ.',
+}
+
+function Cell({ value }: { value: string | boolean }) {
+  if (value === true) return <Check className="mx-auto size-4 text-primary" strokeWidth={2.5} />
+  if (value === false) return <Minus className="mx-auto size-4 text-white/25" />
+  return <span className="font-semibold text-white/85">{value}</span>
 }
 
 export default function PreciosPage() {
@@ -31,7 +37,7 @@ export default function PreciosPage() {
               }`}
             >
               {p.highlighted && (
-                <span className="absolute -top-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-primary px-3 py-1 text-[10px] font-extrabold uppercase tracking-[0.14em] text-white">
+                <span className="absolute -top-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-primary px-3 py-1 text-[10px] font-extrabold uppercase tracking-[0.14em] text-[#0a0a0a]">
                   Más elegido
                 </span>
               )}
@@ -52,18 +58,107 @@ export default function PreciosPage() {
                   </li>
                 ))}
               </ul>
-              <CTAButton
-                href={SITE.appUrl}
-                variant={p.highlighted ? 'primary' : 'outline'}
-                className="mt-auto"
-              >
-                Activar en facil.uno
+              <CTAButton href={SITE.appUrl} variant={p.highlighted ? 'primary' : 'outline'} className="mt-auto">
+                Activar en {SITE.ecosystem}
               </CTAButton>
             </div>
           ))}
         </div>
 
         <p className="mt-8 text-center text-sm text-white/45">{PAYMENT_NOTE}</p>
+      </section>
+
+      {/* Incluido en todos los planes */}
+      <section className="border-t border-white/10 px-5 py-20 sm:px-8">
+        <div className="mx-auto max-w-5xl">
+          <SectionHeading
+            eyebrow="Sin letra chica"
+            title={<>Incluido en <span className="text-primary">todos los planes</span></>}
+            subtitle="No importa el plan que elijas: estas funciones vienen siempre."
+          />
+          <div className="mt-10 grid gap-x-6 gap-y-3 sm:grid-cols-2">
+            {INCLUDED_ALL.map((f) => (
+              <div key={f} className="flex items-start gap-2.5 rounded-xl border border-white/10 bg-white/[0.02] px-4 py-3">
+                <Check className="mt-0.5 size-4 shrink-0 text-primary" />
+                <span className="text-sm text-white/80">{f}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Comparativa detallada */}
+      <section className="border-t border-white/10 px-5 py-20 sm:px-8">
+        <div className="mx-auto max-w-5xl">
+          <SectionHeading
+            eyebrow="Comparativa"
+            title={<>Plan a plan, <span className="text-primary">en detalle</span></>}
+          />
+          <div className="mt-10 overflow-x-auto">
+            <table className="w-full min-w-[640px] border-collapse text-sm">
+              <thead>
+                <tr>
+                  <th className="w-[34%] px-3 py-4 text-left text-[11px] font-extrabold uppercase tracking-[0.14em] text-white/40">
+                    Función
+                  </th>
+                  {PLANS.map((p) => (
+                    <th
+                      key={p.id}
+                      className={`px-3 py-4 text-center text-[11px] font-extrabold uppercase tracking-[0.12em] ${
+                        p.highlighted ? 'text-primary' : 'text-white/70'
+                      }`}
+                    >
+                      {p.name}
+                      <span className="mt-1 block text-[10px] font-semibold normal-case tracking-normal text-white/40">
+                        US${p.price}/mes
+                      </span>
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {COMPARISON.map((row) => (
+                  <tr key={row.feature} className="border-t border-white/10">
+                    <td className="px-3 py-3.5 text-left text-white/75">{row.feature}</td>
+                    {row.values.map((v, i) => (
+                      <td
+                        key={i}
+                        className={`px-3 py-3.5 text-center ${PLANS[i]?.highlighted ? 'bg-primary/[0.05]' : ''}`}
+                      >
+                        <Cell value={v} />
+                      </td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      {/* Cómo elegir tu plan */}
+      <section className="border-t border-white/10 px-5 py-20 sm:px-8">
+        <div className="mx-auto max-w-6xl">
+          <SectionHeading
+            eyebrow="¿Cuál me conviene?"
+            title={<>Encontrá tu <span className="text-primary">plan ideal</span></>}
+            subtitle="Una guía rápida según en qué etapa estás."
+          />
+          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {PROFILES.map((p) => (
+              <Card key={p.title} className="flex flex-col">
+                <span className="grid size-10 place-items-center rounded-xl bg-primary/15 text-primary">
+                  <PackageCheck className="size-5" />
+                </span>
+                <h3 className="mt-4 text-base font-bold leading-snug">{p.title}</h3>
+                <p className="mt-2 flex-1 text-sm leading-relaxed text-white/55">{p.body}</p>
+                <p className="mt-4 text-[12px] font-bold uppercase tracking-[0.12em] text-primary">
+                  Plan {p.plan}
+                </p>
+              </Card>
+            ))}
+          </div>
+        </div>
       </section>
 
       {/* Pago + Plus */}
@@ -91,7 +186,7 @@ export default function PreciosPage() {
             <span className="grid size-11 place-items-center rounded-xl bg-primary/15 text-primary">
               <Sparkles className="size-5" />
             </span>
-            <h3 className="mt-4 text-lg font-bold">FácilUno Plus</h3>
+            <h3 className="mt-4 text-lg font-bold">Facturar Uno Plus</h3>
             <p className="mt-1.5 text-sm leading-relaxed text-white/70">{PLUS_NOTE}</p>
           </Card>
         </div>
@@ -121,11 +216,11 @@ export default function PreciosPage() {
           Empezá con el plan que necesités
         </h2>
         <p className="mx-auto mt-4 max-w-xl text-white/55">
-          Activás tu plan dentro de facil.uno y empezás a facturar tus ventas al instante.
+          Activás tu plan dentro de {SITE.ecosystem} y empezás a facturar tus ventas al instante.
         </p>
         <div className="mt-8 flex justify-center">
           <CTAButton href={SITE.appUrl}>
-            Ir a facil.uno <ArrowRight className="size-4" />
+            Ir a {SITE.ecosystem} <ArrowRight className="size-4" />
           </CTAButton>
         </div>
       </section>

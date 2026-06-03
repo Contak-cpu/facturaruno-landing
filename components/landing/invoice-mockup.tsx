@@ -57,7 +57,7 @@ export function InvoiceMockup() {
             >
               <span
                 className={`flex size-4 shrink-0 items-center justify-center rounded border ${
-                  r.selected ? 'border-primary bg-primary text-white' : 'border-neutral-300'
+                  r.selected ? 'border-primary bg-primary text-[#0a0a0a]' : 'border-neutral-300'
                 }`}
               >
                 {r.selected && <Check className="size-3" strokeWidth={3} />}
@@ -77,7 +77,7 @@ export function InvoiceMockup() {
         </div>
 
         {/* botón de acción */}
-        <button className="mt-3 flex w-full items-center justify-center gap-2 rounded-xl bg-primary py-3 text-sm font-bold uppercase tracking-wide text-white">
+        <button className="mt-3 flex w-full items-center justify-center gap-2 rounded-xl bg-primary py-3 text-sm font-bold uppercase tracking-wide text-[#0a0a0a]">
           <Zap className="size-4" /> Facturar 3 seleccionadas
         </button>
 

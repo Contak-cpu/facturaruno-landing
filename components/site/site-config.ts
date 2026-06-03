@@ -4,8 +4,9 @@
 // ───────────────────────────────────────────────────────────
 
 export const SITE = {
-  name: 'FácilUno',
+  name: 'Facturar Uno',
   product: 'Facturación',
+  ecosystem: 'facil.uno',
   domain: 'facturaruno.uno',
   year: 2026,
   // Destino real de TODOS los CTA (signup / app). Última instancia → facil.uno

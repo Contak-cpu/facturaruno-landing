@@ -56,7 +56,7 @@ export default function Page() {
         </P>
 
         <Callout>
-          En FácilUno no tenés que memorizar esto: el sistema detecta tu condición frente al IVA y te habilita
+          En Facturar Uno no tenés que memorizar esto: el sistema detecta tu condición frente al IVA y te habilita
           solo los comprobantes que podés emitir, y valida los datos del cliente contra el Padrón de AFIP.
         </Callout>
       </Article>
