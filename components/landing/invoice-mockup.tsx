@@ -41,7 +41,7 @@ export function InvoiceMockup() {
             <p className="text-sm font-bold leading-tight">Pendientes de facturar</p>
             <p className="text-[11px] text-neutral-500">Ventas que llegaron solas desde tus tiendas</p>
           </div>
-          <span className="rounded-full bg-primary/10 px-2.5 py-1 text-[11px] font-bold text-primary">
+          <span className="rounded-full bg-amber-100 px-2.5 py-1 text-[11px] font-bold text-amber-700">
             3 seleccionadas
           </span>
         </div>

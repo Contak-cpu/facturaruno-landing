@@ -2,9 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import {
   ArrowRight,
-  ShoppingBag,
   Store,
-  Tag,
   Plug,
   RefreshCw,
   FileCheck2,
@@ -29,25 +27,22 @@ export const metadata: Metadata = {
 const platforms = [
   {
     name: 'Tiendanube',
-    icon: Store,
-    color: 'text-sky-400',
-    ring: 'ring-sky-400/30',
+    logo: '/logos/tiendanube.png',
+    ring: 'ring-sky-400/20',
     body: 'Tus ventas de Tiendanube llegan solas a la tabla de pendientes de facturar. Facturás cada pedido o todos juntos, en lote.',
     detail: 'Ideal para tiendas que ya operan en Tiendanube y quieren emitir sin volver a cargar datos.',
   },
   {
     name: 'Shopify',
-    icon: ShoppingBag,
-    color: 'text-emerald-400',
-    ring: 'ring-emerald-400/30',
+    logo: '/logos/shopify.png',
+    ring: 'ring-emerald-400/20',
     body: 'Conectás tu tienda Shopify y las órdenes se vuelven comprobantes electrónicos sin cargar nada a mano.',
     detail: 'Pensado para quienes venden con Shopify y necesitan facturar con CAE argentino.',
   },
   {
     name: 'MercadoLibre',
-    icon: Tag,
-    color: 'text-amber-400',
-    ring: 'ring-amber-400/30',
+    logo: '/logos/mercadolibre.png',
+    ring: 'ring-amber-400/20',
     body: 'Tus ventas de MercadoLibre entran al flujo de facturación con el cliente, los ítems y los montos ya cargados.',
     detail: 'Para vendedores de ML que quieren cumplir con la factura sin frenar la operación.',
   },
@@ -90,11 +85,12 @@ export default function IntegracionesPage() {
         <div className="mt-12 grid gap-5 md:grid-cols-3">
           {platforms.map((p) => (
             <Card key={p.name} className={`flex flex-col ring-1 ${p.ring}`}>
-              <span className={`grid size-12 place-items-center rounded-xl bg-white/[0.04] ${p.color}`}>
-                <p.icon className="size-6" />
-              </span>
-              <h3 className="mt-4 text-lg font-bold">{p.name}</h3>
-              <p className="mt-1.5 text-sm leading-relaxed text-white/55">{p.body}</p>
+              <h3 className="sr-only">{p.name}</h3>
+              <div className="flex h-20 items-center justify-center rounded-xl bg-white px-6">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={p.logo} alt={`Logo de ${p.name}`} className="max-h-12 w-auto object-contain" />
+              </div>
+              <p className="mt-5 text-sm leading-relaxed text-white/55">{p.body}</p>
               <p className="mt-4 border-t border-white/10 pt-4 text-[13px] leading-relaxed text-white/45">
                 {p.detail}
               </p>
