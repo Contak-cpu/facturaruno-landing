@@ -174,12 +174,12 @@ export function Home() {
           <MiniCard>
             <div className="mb-3 flex items-center justify-between">
               <p className="text-sm font-bold">Emitiendo lote</p>
-              <span className="rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-bold text-amber-700">
+              <span className="rounded-full bg-emerald-100 px-2 py-0.5 text-[11px] font-bold text-emerald-700">
                 248 / 250
               </span>
             </div>
             <div className="h-2 overflow-hidden rounded-full bg-neutral-200">
-              <div className="h-full w-[99%] rounded-full bg-amber-500" />
+              <div className="h-full w-[99%] rounded-full bg-emerald-500" />
             </div>
             <div className="mt-3 space-y-2">
               {[
@@ -210,7 +210,7 @@ export function Home() {
         mini={
           <MiniCard>
             <div className="mb-3 flex items-center gap-2">
-              <span className="grid size-8 place-items-center rounded-lg bg-amber-100 text-amber-700">
+              <span className="grid size-8 place-items-center rounded-lg bg-emerald-100 text-emerald-700">
                 <Bot className="size-4" />
               </span>
               <p className="text-sm font-bold">Regla activa</p>
@@ -222,13 +222,13 @@ export function Home() {
               <div className="rounded-lg bg-neutral-100 px-3 py-2">
                 <span className="font-bold text-neutral-500">SI</span> la venta está pagada y el monto &gt; $0
               </div>
-              <div className="flex items-center gap-2 rounded-lg bg-amber-50 px-3 py-2">
-                <FileCheck2 className="size-4 text-amber-600" />
-                <span><span className="font-bold text-amber-700">ENTONCES</span> emitir factura</span>
+              <div className="flex items-center gap-2 rounded-lg bg-emerald-50 px-3 py-2">
+                <FileCheck2 className="size-4 text-emerald-600" />
+                <span><span className="font-bold text-emerald-700">ENTONCES</span> emitir factura</span>
               </div>
-              <div className="flex items-center gap-2 rounded-lg bg-amber-50 px-3 py-2">
-                <Mail className="size-4 text-amber-600" />
-                <span><span className="font-bold text-amber-700">Y</span> enviar el PDF al cliente</span>
+              <div className="flex items-center gap-2 rounded-lg bg-emerald-50 px-3 py-2">
+                <Mail className="size-4 text-emerald-600" />
+                <span><span className="font-bold text-emerald-700">Y</span> enviar el PDF al cliente</span>
               </div>
             </div>
           </MiniCard>

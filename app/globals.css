@@ -8,15 +8,15 @@
   --foreground: #0f172a;
   --card: #ffffff;
   --card-foreground: #0f172a;
-  /* ▼▼ COLOR DE MARCA — Facturar Uno = amarillo/dorado ▼▼ (cambialo acá y se recolorea todo) */
-  --primary: #eab308;
+  /* ▼▼ COLOR DE MARCA — Facturar Uno = verde esmeralda ▼▼ (cambialo acá y se recolorea todo) */
+  --primary: #10b981;
   --primary-foreground: #0a0a0a;
   /* ▲▲ */
   --muted: #f3f3f7;
   --muted-foreground: #475569;
   --border: #e2e2ec;
   --input: #e2e2ec;
-  --ring: #eab308; /* = --primary */
+  --ring: #10b981; /* = --primary */
   --radius: 0.75rem;
 }
 
@@ -25,15 +25,15 @@
   --foreground: #f4f4f5;
   --card: #0a0a0a;
   --card-foreground: #f4f4f5;
-  /* ▼▼ COLOR DE MARCA (dark) — Facturar Uno = amarillo ▼▼ */
-  --primary: #facc15;
+  /* ▼▼ COLOR DE MARCA (dark) — Facturar Uno = verde esmeralda ▼▼ */
+  --primary: #34d399;
   --primary-foreground: #0a0a0a;
   /* ▲▲ */
   --muted: #161618;
   --muted-foreground: #a1a1aa;
   --border: #1f1f23;
   --input: #1f1f23;
-  --ring: #facc15; /* = --primary */
+  --ring: #34d399; /* = --primary */
 }
 
 @theme inline {

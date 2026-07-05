@@ -1,5 +1,5 @@
 // Hexágono oficial de la marca (misma geometría que facil.uno / fulfillment),
-// en la variante DORADA/AMARILLA que corresponde a Facturar Uno.
+// en la variante VERDE ESMERALDA que corresponde a Facturar Uno.
 export function HexMark({ size = 32, className }: { size?: number; className?: string }) {
   return (
     <svg
@@ -13,16 +13,16 @@ export function HexMark({ size = 32, className }: { size?: number; className?: s
     >
       <defs>
         <linearGradient id="fu-fact-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stopColor="#F5C842" />
-          <stop offset="100%" stopColor="#A86F00" />
+          <stop offset="0%" stopColor="#34D399" />
+          <stop offset="100%" stopColor="#047857" />
         </linearGradient>
         <linearGradient id="fu-fact-top" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stopColor="#FFE89A" />
-          <stop offset="100%" stopColor="#F5C842" />
+          <stop offset="0%" stopColor="#A7F3D0" />
+          <stop offset="100%" stopColor="#34D399" />
         </linearGradient>
         <linearGradient id="fu-fact-right" x1="0%" y1="0%" x2="0%" y2="100%">
-          <stop offset="0%" stopColor="#DDA518" />
-          <stop offset="100%" stopColor="#7A4E00" />
+          <stop offset="0%" stopColor="#10B981" />
+          <stop offset="100%" stopColor="#065F46" />
         </linearGradient>
       </defs>
       <polygon points="23,2 42,13 42,36 23,47 4,36 4,13" fill="url(#fu-fact-bg)" />
